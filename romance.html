@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <meta
+      name="description"
+      content="Explore our collection of romance books and novels. Discover your next favorite love story."
+    />
+
+    <title>Romance Books | Online Bookstore</title>
+
+    <link rel="stylesheet" href="romance.css" />
+  </head>
+
+  <body>
+    <!-- HEADER -->
+    <header class="header">
+      <a href="romance.html" class="logo">
+        <img src="side-icon/pro4.jpg" alt="Bookstore logo" />
+      </a>
+
+      <h1>Romance Books & Novels</h1>
+
+      <div class="header-right">
+        <div class="language-switcher">
+          <select id="language" aria-label="Select language">
+            <option value="en" selected>EN</option>
+            <option value="tr">TR</option>
+          </select>
+        </div>
+
+        <a href="Login.html" class="login">Login</a>
+      </div>
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <main id="home">
+      <!-- INTRODUCTION -->
+      <section class="intro" id="about">
+        <p>
+          Discover inspiring love stories and unforgettable characters through
+          our collection of romance books. Explore stories of love, passion,
+          emotional struggles and personal growth. Whether you enjoy sweet
+          romances or intense dramas, find a story that speaks to you.
+        </p>
+      </section>
+
+      <!-- BOOK COLLECTION -->
+      <section class="container" id="books">
+        <h2 class="section-title">Explore Our Books</h2>
+
+        <div class="bestseller-section">
+          <!-- PREMIUM BOOKS -->
+          <section class="category">
+            <h3>Premium Books</h3>
+
+            <article class="book">
+              <img src="books/twisted.jpg" alt="Twisted Love book cover" />
+
+              <div class="details">
+                <h4>Twisted Love</h4>
+
+                <p class="author">Ana Huang</p>
+
+                <p class="format">Hardcover</p>
+
+                <p class="price">22,00 €</p>
+
+                <button type="button">Add to Cart</button>
+              </div>
+            </article>
+
+            <article class="book">
+              <img src="books/verity.jpeg" alt="Verity book cover" />
+
+              <div class="details">
+                <h4>Verity</h4>
+
+                <p class="author">Colleen Hoover</p>
+
+                <p class="format">Hardcover</p>
+
+                <p class="price">25,00 €</p>
+
+                <button type="button">Add to Cart</button>
+              </div>
+            </article>
+          </section>
+
+          <!-- AFFORDABLE BOOKS -->
+          <section class="category">
+            <h3>Affordable Books</h3>
+
+            <article class="book">
+              <img src="books/now.jpg" alt="The Way I Am Now book cover" />
+
+              <div class="details">
+                <h4>The Way I Am Now</h4>
+
+                <p class="author">Amber Smith</p>
+
+                <p class="format">Hardcover</p>
+
+                <p class="price">18,00 €</p>
+
+                <button type="button">Add to Cart</button>
+              </div>
+            </article>
+
+            <article class="book">
+              <img src="books/IT.jpg" alt="It Ends With Us book cover" />
+
+              <div class="details">
+                <h4>It Ends With Us</h4>
+
+                <p class="author">Colleen Hoover</p>
+
+                <p class="format">Hardcover</p>
+
+                <p class="price">22,00 €</p>
+
+                <button type="button">Add to Cart</button>
+              </div>
+            </article>
+          </section>
+        </div>
+      </section>
+    </main>
+    <script>
+ const languageSelector = document.getElementById("language");
+
+languageSelector.addEventListener("change", function () {
+
+    if (languageSelector.value === "tr") {
+        window.location.href = "tr.html";
+    }
+
+    else if (languageSelector.value === "en") {
+        window.location.href = "romance.html";
+    }
+
+});
+    </script>
+   
+  </body>
+</html>

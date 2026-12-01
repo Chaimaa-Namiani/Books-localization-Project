@@ -1,0 +1,358 @@
+
+/* =========================
+   GENERAL SETTINGS
+========================= */
+
+:root {
+    --primary: rgb(130, 50, 130);
+    --secondary: plum;
+    --dark: rgb(90, 29, 90);
+    --text: rgb(245, 235, 245);
+    --muted: rgb(205, 185, 205);
+    --button: #e60023;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Georgia, "Times New Roman", serif;
+    background-color: var(--primary);
+    color: var(--text);
+}
+
+
+/* =========================
+   HEADER
+========================= */
+
+.header {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+    gap: 20px;
+    padding: 12px 24px;
+}
+
+.logo {
+    justify-self: start;
+}
+
+.logo img {
+    width: 75px;
+    height: 75px;
+    object-fit: contain;
+}
+
+.header h1 {
+    font-size: 28px;
+    text-align: center;
+    margin: 0;
+}
+
+.header-right {
+    display: flex;
+    align-items: center;
+    justify-self: end;
+    gap: 25px;
+}
+
+.navigation {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+}
+
+
+/* LANGUAGE SWITCHER */
+
+.language-switcher select {
+    background-color: transparent;
+    color: var(--text);
+    border: 1px solid var(--text);
+    border-radius: 5px;
+    padding: 8px 10px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    outline: none;
+}
+
+.language-switcher select option {
+    background-color: var(--dark);
+    color: white;
+}
+
+.language-switcher select:hover {
+    background-color: var(--dark);
+}
+
+
+.login {
+    color: var(--text);
+    font-size: 17px;
+    font-weight: bold;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: color 0.2s ease;
+}
+
+.login:hover {
+    color: white;
+    text-decoration: underline;
+}
+
+
+/* =========================
+   INTRODUCTION
+========================= */
+
+.intro {
+    max-width: 1450px;
+    margin: 20px auto;
+    padding: 0 28px;
+}
+
+.intro p {
+    font-size: 18px;
+    line-height: 1.7;
+    margin: 0;
+}
+
+
+/* =========================
+   BOOK CONTAINER
+========================= */
+
+.container {
+    width: min(90%, 1250px);
+    margin: 30px auto;
+    text-align: center;
+}
+
+.section-title {
+    font-size: 28px;
+    margin-bottom: 25px;
+}
+
+.bestseller-section {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+}
+
+
+/* =========================
+   CATEGORIES
+========================= */
+
+.category {
+    background-color: var(--secondary);
+    padding: 22px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.category h3 {
+    font-size: 23px;
+    margin: 15px 0 25px;
+    color: var(--text);
+}
+
+
+/* =========================
+   BOOK CARDS
+========================= */
+
+.book {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 15px;
+    margin-bottom: 20px;
+    background-color: var(--dark);
+    border-radius: 8px;
+    text-align: left;
+    min-width: 0;
+}
+
+.book:last-child {
+    margin-bottom: 0;
+}
+
+.book img {
+    width: 115px;
+    height: 165px;
+    object-fit: cover;
+    border-radius: 5px;
+    flex-shrink: 0;
+}
+
+.details {
+    min-width: 0;
+    line-height: 1.5;
+}
+
+.details h4 {
+    font-size: 19px;
+    margin: 0 0 5px;
+    overflow-wrap: anywhere;
+}
+
+.details p {
+    margin: 4px 0;
+    font-size: 16px;
+}
+
+.author {
+    color: var(--muted);
+}
+
+.format {
+    color: var(--text);
+}
+
+.price {
+    font-weight: bold;
+}
+
+
+/* =========================
+   BUTTON
+========================= */
+
+button {
+    background-color: var(--button);
+    color: white;
+    border: none;
+    border-radius: 6px;
+    padding: 11px 15px;
+    margin-top: 8px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+button:hover {
+    background-color: darkred;
+}
+
+button:focus-visible,
+a:focus-visible {
+    outline: 3px solid white;
+    outline-offset: 3px;
+}
+
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+@media (max-width: 850px) {
+
+    .header {
+        grid-template-columns: auto 1fr;
+        gap: 12px;
+    }
+
+    .header h1 {
+        font-size: 23px;
+        text-align: right;
+    }
+
+    .header-right {
+        grid-column: 1 / -1;
+        justify-self: center;
+    }
+
+    .bestseller-section {
+        grid-template-columns: 1fr;
+    }
+
+    .container {
+        width: 92%;
+    }
+
+}
+
+
+/* MOBILE */
+
+@media (max-width: 500px) {
+
+    .header {
+        padding: 12px;
+    }
+
+    .logo img {
+        width: 48px;
+        height: 48px;
+    }
+
+    .header h1 {
+        font-size: 19px;
+    }
+
+    .header-right {
+        width: 100%;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .navigation {
+        gap: 12px;
+    }
+
+    .navigation a,
+    .login {
+        font-size: 14px;
+    }
+
+    .intro {
+        padding: 0 16px;
+    }
+
+    .intro p {
+        font-size: 16px;
+    }
+
+    .section-title {
+        font-size: 23px;
+    }
+
+    .category {
+        padding: 12px;
+    }
+
+    .category h3 {
+        font-size: 20px;
+    }
+
+    .book {
+        gap: 12px;
+        padding: 10px;
+    }
+
+    .book img {
+        width: 85px;
+        height: 125px;
+    }
+
+    .details h4 {
+        font-size: 16px;
+    }
+
+    .details p {
+        font-size: 14px;
+    }
+
+    button {
+        font-size: 13px;
+        padding: 9px 11px;
+    }
+
+}
+
