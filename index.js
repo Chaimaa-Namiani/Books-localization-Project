@@ -7,7 +7,7 @@ languageSelector.addEventListener("change", function () {
     }
 
     else if (languageSelector.value === "en") {
-        window.location.href = "romance.html";
+        window.location.href = "index.html";
     }
 
 });
