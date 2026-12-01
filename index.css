@@ -240,10 +240,7 @@ a:focus-visible {
         text-align: right;
     }
 
-    .header-right {
-        grid-column: 1 / -1;
-        justify-self: center;
-    }
+ 
 
     .bestseller-section {
         grid-template-columns: 1fr;
@@ -273,21 +270,11 @@ a:focus-visible {
         font-size: 19px;
     }
 
-    .header-right {
-        width: 100%;
-        justify-content: center;
-        gap: 15px;
-    }
-
     .navigation {
         gap: 12px;
     }
 
-    .navigation a,
-    .login {
-        font-size: 14px;
-    }
-
+  
     .intro {
         padding: 0 16px;
     }
