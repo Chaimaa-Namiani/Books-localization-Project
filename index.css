@@ -41,7 +41,7 @@ header {
    
 } */
 
-.header nav {
+nav {
     display: flex;
     justify-content: space-between;
    /* display: grid;
