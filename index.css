@@ -28,19 +28,25 @@ body {
 /* =========================
    HEADER
 ========================= */
-
-.header {
+header {
+    display: flex;
+    justify-content: space-between;
+    padding: 25px;
+   }
+/* .header {
    
-    /* align-items: center;
-    gap: 20px; */
-    padding: 12px 24px;
-}
-.header nav {
-    /* display: flex;
-    justify-content: space-between; */
-   display: grid;
-      grid-template-columns: 75px 1fr 75px;
     align-items: center;
+    gap: 20px;
+    padding: 12px 24px;
+   
+} */
+
+.header nav {
+    display: flex;
+    justify-content: space-between;
+   /* display: grid;
+      grid-template-columns: 75px 1fr 75px;
+    align-items: center; */
     width: 100%;
 }
 .logo {
