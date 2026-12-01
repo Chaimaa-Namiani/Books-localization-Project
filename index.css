@@ -36,10 +36,11 @@ body {
     gap: 20px;
     padding: 12px 24px;
 }
-.header-index {
-   display: flex;
-   justify-content: space-evenly;
-     }
+nav {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+}
 .logo {
     justify-self: start;
 }
